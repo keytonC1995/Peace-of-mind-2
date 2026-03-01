@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Peace of Mind | Premium Handyman & Hauling</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --primary: #1e293b;
+    --accent: #c49a3a;
+    --light: #f8fafc;
+    --dark: #0f172a;
+}
+
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    background: var(--light);
+    color: #333;
+}
+
+header {
+    background: var(--dark);
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header img {
+    height: 70px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: var(--accent);
+}
+
+.hero {
+    height: 85vh;
+    background: linear-gradient(rgba(15,23,42,0.8), rgba(15,23,42,0.8)),
+    url('logo.jpg') center/cover no-repeat;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5em;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background: var(--accent);
+    padding: 15px 35px;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #a67c27;
+}
+
+section {
+    padding: 80px 10%;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2em;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.reviews {
+    background: var(--primary);
+    color: white;
+}
+
+.review-card {
+    background: #334155;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.booking iframe,
+.map iframe {
+    width: 100%;
+    height: 500px;
+    border-radius: 10px;
+    border: none;
+}
+
+footer {
+    background: var(--dark);
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="logo.jpg" alt="Peace of Mind Logo">
+    <nav>
+        <a href="#services">Services</a>
+        <a href="#booking">Book</a>
+        <a href="#map">Service Area</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h1>Peace of Mind</h1>
+        <p>Premium Handyman & Hauling Services</p>
+        <a href="#booking" class="btn">Schedule Service</a>
+    </div>
+</section>
+
+<section id="services">
+    <h2 class="section-title">Our Services</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Electrical</h3>
+            <p>Ceiling fans, outlets, lighting installation.</p>
+        </div>
+        <div class="card">
+            <h3>Drywall</h3>
+            <p>Repairs, patching, texture matching.</p>
+        </div>
+        <div class="card">
+            <h3>Tile & Paint</h3>
+            <p>Backsplashes, interior painting, finishing work.</p>
+        </div>
+        <div class="card">
+            <h3>Hauling</h3>
+            <p>Junk removal, furniture removal, debris hauling.</p>
+        </div>
+    </div>
+</section>
+
+<section id="booking" class="booking">
+    <h2 class="section-title">Book Your Appointment</h2>
+    <iframe src="https://calendly.com/YOUR-LINK"></iframe>
+</section>
+
+<section id="map" class="map">
+    <h2 class="section-title">Service Area</h2>
+    <iframe src="https://www.google.com/maps/embed?pb=YOUR_MAP_CODE"></iframe>
+</section>
+
+<section id="reviews" class="reviews">
+    <h2 class="section-title">What Clients Say</h2>
+    <div class="review-card">
+        ⭐⭐⭐⭐⭐  
+        "Fast, professional, and fair pricing. Highly recommend!"
+    </div>
+    <div class="review-card">
+        ⭐⭐⭐⭐⭐  
+        "Installed my ceiling fan perfectly and cleaned everything up."
+    </div>
+    <div class="review-card">
+        ⭐⭐⭐⭐⭐  
+        "Best hauling service in the area. On time and reliable."
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Contact</h2>
+    <p><strong>Phone:</strong> (YOUR NUMBER)</p>
+    <p><strong>Email:</strong> your@email.com</p>
+</section>
+
+<footer>
+    © 2026 Peace of Mind | Hauling & Handyman Services
+</footer>
+
+</body>
+</html>
